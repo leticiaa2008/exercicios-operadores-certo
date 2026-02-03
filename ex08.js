@@ -14,13 +14,7 @@ Ordem de execução da expressão:
 
 3) Comparação (>):
    20 > 20 = false
-
-4) Negação lógica (!):
-   !false = true
-
-5) Operador lógico AND (&&):
-   false && true = false
 */
-
+//Deu falso pois 20 é igual a 20 e não maior.
 // Exibe o resultado final no console
 console.log(resultado); // false
